@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@theme {
+  --color-ink: #0f3d2e; --color-mint: #f1f7f3; --color-gold: #f2a900; --color-leaf: #bfe3cd; --color-peach: #f6c3b4;
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "Figtree", system-ui, sans-serif;
+}
+button { cursor: pointer; } button:disabled { cursor: not-allowed; }
